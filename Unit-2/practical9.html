@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Responsive Web Page</title>
+
+  <style>
+    /* Mobile-first design */
+    body {
+      font-family: Arial;
+      margin: 0;
+      padding: 10px;
+      background-color: lightyellow;
+    }
+
+    .container {
+      width: 100%;
+      padding: 10px;
+      background-color: lightgray;
+    }
+
+    h1 {
+      font-size: 6vw;   /* flexible unit */
+      text-align: center;
+    }
+
+    /* Media Query for tablets and desktops */
+    @media (min-width: 768px) {
+      body {
+        background-color: lightblue;
+      }
+
+      .container {
+        width: 60%;
+        margin: auto;
+      }
+
+      h1 {
+        font-size: 3vw;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Responsive Web Page</h1>
+    <p>
+      This page adjusts layout and font size based on screen size.
+    </p>
+  </div>
+
+</body>
+</html>

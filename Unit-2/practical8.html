@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Selectors</title>
+
+  <style>
+    /* Universal Selector */
+    * {
+      font-family: Arial;
+    }
+
+    /* ID Selector */
+    #main {
+      color: red;
+    }
+
+    /* Class Selector */
+    .text {
+      color: blue;
+    }
+
+    /* Descendant Selector */
+    div p {
+      color: green;
+    }
+
+    /* Group Selector */
+    h1, h2 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Selectors Demo</h1>
+  <h2>Group Selector</h2>
+
+  <p class="text">This is Class Selector</p>
+
+  <p id="main">This is ID Selector</p>
+
+  <div>
+    <p>This paragraph uses Descendant Selector</p>
+  </div>
+
+</body>
+</html>
